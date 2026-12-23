@@ -1,6 +1,6 @@
 /* Tema de Año Nuevo. Para quitarlo: borra anonuevo.css, anonuevo.js y las partes marcadas "Año Nuevo" en index.html */
 :root{--sol:#f4b93a}
-header{background:linear-gradient(90deg,#faf8f8 34%,#d3eef3 68%,#ffe3a1)!important}
+body header{background:linear-gradient(90deg,#faf8f8 34%,#d3eef3 68%,#ffe3a1)}
 nav a{color:#33454d!important}nav a[aria-current]{color:#0b2f45!important;box-shadow:inset 0 -3px #0097b2!important}
 .hero{background:linear-gradient(105deg,#012c38 0%,#016e82 46%,#3aa7ae 68%,#f4b93a 100%);overflow:hidden}
 .hero::before{display:none}
@@ -13,7 +13,7 @@ main .hero h1{font-size:clamp(40px,5.7vw,78px);max-width:8.6em}main .hero .lead{
 .reloj{display:flex;gap:clamp(16px,2.4vw,34px)}.reloj span{text-align:center;color:#4c5b62;font-size:15px}
 .reloj b{display:block;font-size:clamp(34px,4.2vw,54px);line-height:1.05;font-weight:500;color:var(--deep);font-variant-numeric:tabular-nums}
 @media(max-width:900px){
-header{background:linear-gradient(100deg,#faf8f8 46%,#d3eef3 74%,#ffe3a1)!important}
+body header{background:linear-gradient(100deg,#faf8f8 46%,#d3eef3 74%,#ffe3a1)}
 .hero{background:linear-gradient(180deg,#f4b93a 0%,#3aa7ae 24%,#016e82 50%,#012c38 100%)}
 .hero>img{width:100%!important;height:54%!important;bottom:auto!important;object-position:76% 20%;-webkit-mask-image:linear-gradient(#000 58%,transparent);mask-image:linear-gradient(#000 58%,transparent)}
 .hero>div{padding-top:min(72vw,430px)!important;align-content:end!important}
@@ -21,7 +21,7 @@ header{background:linear-gradient(100deg,#faf8f8 46%,#d3eef3 74%,#ffe3a1)!import
 }
 
 /* Animaciones suaves */
-header,.hero{background-size:180% 100%!important;animation:degradado 14s ease-in-out infinite alternate}
+body header,main .hero{background-size:180% 100%;animation:degradado 14s ease-in-out infinite alternate}
 @keyframes degradado{from{background-position:0 0}to{background-position:55% 0}}
 .hero>img{animation:acerca 18s ease-in-out infinite alternate;transform-origin:70% 40%}
 @keyframes acerca{to{transform:scale(1.06)}}
@@ -32,5 +32,5 @@ header,.hero{background-size:180% 100%!important;animation:degradado 14s ease-in
 .saludo h2{background:linear-gradient(90deg,#016e82 0 35%,#d99a12 50%,#016e82 65% 100%) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:brillo 6s ease-in-out infinite}
 @keyframes brillo{0%,20%{background-position:100% 0}80%,100%{background-position:0 0}}
 .serv li,.cli li{transition:transform .25s,box-shadow .25s}.serv li:hover,.cli li:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(1,62,76,.18)}
-@media(max-width:900px){header{background-size:180% 100%!important}.hero{background-size:100% 100%!important;animation:none}}
-header{animation-name:cabecera!important}@keyframes cabecera{from{background-position:62% 0}to{background-position:100% 0}}
+@media(max-width:900px){body header{background-size:180% 100%}main .hero{background-size:100% 100%;animation:none}}
+body header{animation-name:cabecera}@keyframes cabecera{from{background-position:62% 0}to{background-position:100% 0}}
