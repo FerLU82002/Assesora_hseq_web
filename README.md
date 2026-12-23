@@ -23,3 +23,7 @@ En el repositorio: Settings > Pages > Deploy from a branch > `main` / `(root)`.
 ## Contacto en el sitio
 
 Los botones "Cotizar" y "Enviar" abren WhatsApp al 947 623 527 con el mensaje escrito. No se guarda ningún dato.
+
+## Versión de Navidad (rama `asesora-navidad`)
+
+El tema vive en `navidad.css` y `navidad.js`, más las partes marcadas "Navidad" en `index.html`. La versión normal sigue en `main`.
