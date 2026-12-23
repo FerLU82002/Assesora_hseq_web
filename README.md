@@ -24,6 +24,6 @@ En el repositorio: Settings > Pages > Deploy from a branch > `main` / `(root)`.
 
 Los botones "Cotizar" y "Enviar" abren WhatsApp al 947 623 527 con el mensaje escrito. No se guarda ningún dato.
 
-## Versión de Navidad (rama `asesora-navidad`)
+## Versión de Año Nuevo (rama `asesora-ano-nuevo`)
 
-El tema vive en `navidad.css` y `navidad.js`, más las partes marcadas "Navidad" en `index.html`. La versión normal es el commit `7600f6c`.
+El tema vive en `anonuevo.css` y `anonuevo.js`, más las partes marcadas "Año Nuevo" en `index.html`. El año y la cuenta regresiva se calculan solos con la hora de Lima. La versión normal es el commit `7600f6c` y la navideña está en `asesora-navidad`.
