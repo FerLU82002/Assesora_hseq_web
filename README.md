@@ -26,4 +26,4 @@ Los botones "Cotizar" y "Enviar" abren WhatsApp al 947 623 527 con el mensaje es
 
 ## Versión de Navidad (rama `asesora-navidad`)
 
-El tema vive en `navidad.css` y `navidad.js`, más las partes marcadas "Navidad" en `index.html`. La versión normal sigue en `main`.
+El tema vive en `navidad.css` y `navidad.js`, más las partes marcadas "Navidad" en `index.html`. La versión normal es el commit `7600f6c`.
